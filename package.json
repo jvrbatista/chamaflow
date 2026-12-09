@@ -1,0 +1,29 @@
+{
+  "name": "chamaflow",
+  "version": "1.0.0",
+  "description": "MVP de gestão de chamados com controle de SLA",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "seed": "tsx scripts/seed.ts",
+    "test": "node --import tsx --test tests/chamadoService.test.ts tests/api.test.ts",
+    "test:coverage": "node --import tsx --test --experimental-test-coverage tests/chamadoService.test.ts tests/api.test.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^22.20.7",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  },
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.13"
+  }
+}
