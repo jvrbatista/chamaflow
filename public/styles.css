@@ -1,0 +1,30 @@
+:root { --azul: #1d4ed8; --texto: #172033; --suave: #5b667a; --borda: #dbe1ea; --fundo: #f4f6fa; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: var(--texto); background: var(--fundo); }
+header { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; background: #fff; border-bottom: 1px solid var(--borda); }
+h1 { margin: 0; font-size: 1.4rem; color: var(--azul); }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+button { font: inherit; padding: 8px 14px; border: 1px solid var(--azul); border-radius: 6px; background: var(--azul); color: #fff; cursor: pointer; }
+button.secundario { background: #fff; color: var(--azul); }
+button.perigo { background: #fff; color: #b91c1c; border-color: #b91c1c; }
+.resumo { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.indicador, .cartao { background: #fff; border: 1px solid var(--borda); border-radius: 10px; padding: 16px; }
+.indicador strong { display: block; font-size: 1.8rem; }
+.filtros { display: flex; gap: 16px; margin: 20px 0; flex-wrap: wrap; }
+label { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; color: var(--suave); }
+input, select, textarea { font: inherit; padding: 8px; border: 1px solid var(--borda); border-radius: 6px; color: var(--texto); background: #fff; }
+.lista { display: grid; gap: 12px; }
+.cartao.atrasado { border-left: 6px solid #b91c1c; }
+.cartao h3 { margin: 8px 0 4px; }
+.cartao p { margin: 4px 0; overflow-wrap: anywhere; }
+.meta { color: var(--suave); font-size: .88rem; }
+.selo { display: inline-block; margin-right: 6px; padding: 2px 8px; border-radius: 99px; font-size: .75rem; font-weight: 600; background: #e5e9f2; }
+.selo.ALTA, .selo.ATRASADO { background: #fee2e2; color: #991b1b; }
+.selo.MEDIA { background: #fef3c7; color: #854d0e; }
+.selo.BAIXA { background: #dcfce7; color: #166534; }
+.acoes { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+#mensagem, .erro { background: #fee2e2; color: #991b1b; padding: 10px 14px; border-radius: 6px; }
+dialog { width: min(480px, 92vw); border: 1px solid var(--borda); border-radius: 12px; padding: 24px; }
+dialog::backdrop { background: rgb(15 23 42 / .5); }
+form { display: grid; gap: 12px; }
+menu { display: flex; justify-content: flex-end; gap: 8px; padding: 0; margin: 0; }

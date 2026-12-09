@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ChamaFlow · Gestão de chamados</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>ChamaFlow</h1>
+    <button id="btn-novo" type="button">+ Novo chamado</button>
+  </header>
+
+  <main>
+    <section id="resumo" class="resumo" aria-label="Resumo"></section>
+
+    <section class="filtros">
+      <label>Status
+        <select id="filtro-status">
+          <option value="">Todos</option>
+          <option value="ABERTO">Aberto</option>
+          <option value="EM_ANDAMENTO">Em andamento</option>
+          <option value="RESOLVIDO">Resolvido</option>
+          <option value="FECHADO">Fechado</option>
+        </select>
+      </label>
+      <label>Prioridade
+        <select id="filtro-prioridade">
+          <option value="">Todas</option>
+          <option value="ALTA">Alta</option>
+          <option value="MEDIA">Média</option>
+          <option value="BAIXA">Baixa</option>
+        </select>
+      </label>
+    </section>
+
+    <p id="mensagem" role="alert" hidden></p>
+    <section id="lista" class="lista"></section>
+  </main>
+
+  <dialog id="dialogo">
+    <form id="formulario">
+      <h2 id="titulo-dialogo">Novo chamado</h2>
+      <label>Título <input name="titulo" required minlength="5" maxlength="100"></label>
+      <label>Descrição <textarea name="descricao" required minlength="10" maxlength="500" rows="4"></textarea></label>
+      <label>Solicitante <input name="solicitante" required minlength="3" maxlength="80"></label>
+      <label>Prioridade
+        <select name="prioridade">
+          <option value="ALTA">Alta (prazo de 4h)</option>
+          <option value="MEDIA" selected>Média (prazo de 24h)</option>
+          <option value="BAIXA">Baixa (prazo de 72h)</option>
+        </select>
+      </label>
+      <p id="erro-formulario" class="erro" hidden></p>
+      <menu>
+        <button type="button" id="btn-cancelar" class="secundario">Cancelar</button>
+        <button type="submit">Salvar</button>
+      </menu>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
